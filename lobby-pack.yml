@@ -1,0 +1,11 @@
+# Ciriland ultimate lobby pack
+pack: ultimate
+world: "lobby + nether_lobby + end_lobby"
+environment: MULTI_WORLD
+spawn: "principal 0.5,76,18.5; nether 0.5,74,18.5; end 0.5,75,18.5"
+features:
+  pvp: false
+  mob-spawning: false
+  build: false
+  rtp-villager: true
+  rtp-menu: true
