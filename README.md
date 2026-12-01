@@ -1,4 +1,4 @@
-# Lobby Ultimate — Ciriland
+# Lobby Ultimate — The World SMP
 
 Pacote unificado com os três mundos de lobby independentes. É um único repositório/pacote para baixar, mas mantém três mundos separados e não mistura nenhum deles com o Survival.
 
@@ -8,13 +8,13 @@ Pacote unificado com os três mundos de lobby independentes. É um único reposi
 - Mundo configurado: `lobby + nether_lobby + end_lobby`
 - Spawn de referência: `principal 0.5,76,18.5; nether 0.5,74,18.5; end 0.5,75,18.5`
 - Construção: Inclui as arquiteturas Principal, Nether e End, cada uma no seu próprio mundo, com NPC cartógrafo de RTP.
-- Interação central: NPC cartógrafo protegido; clique com o botão direito para abrir o menu RTP do CirilandCore.
+- Interação central: NPC cartógrafo protegido; clique com o botão direito para abrir o menu RTP do The World SMPCore.
 
-> Este repositório guarda a especificação e a configuração do lobby. O mundo Minecraft jogável é gerado pelo CirilandCore no servidor e pode ser exportado como ZIP com `/theworld exportlobbies`. Não há um arquivo de mundo binário neste repositório ainda.
+> Este repositório guarda a especificação e a configuração do lobby. O mundo Minecraft jogável é gerado pelo The World SMPCore no servidor e pode ser exportado como ZIP com `/theworld exportlobbies`. Não há um arquivo de mundo binário neste repositório ainda.
 
 ## Gerar no servidor
 
-1. Instale o JAR compilado do CirilandCore em `plugins/`.
+1. Instale o JAR compilado do The World SMPCore em `plugins/`.
 2. Reinicie o servidor.
 3. Como administrador, execute `/theworld gerarlobbies` para criar os mundos que ainda não existem.
 4. Para gerar uma nova versão sem apagar os mundos antigos, faça backup e execute `/theworld regenerarlobbies`.
@@ -24,11 +24,11 @@ Pacote unificado com os três mundos de lobby independentes. É um único reposi
 
 - Paper 26.3
 - Java 25
-- CirilandCore
+- The World SMPCore
 
-Projeto Ciriland — mundos de lobby separados do Survival.
+Projeto The World SMP — mundos de lobby separados do Survival.
 
 
 ## Pacote único para hospedagem
 
-Execute `/theworld exportlobbies` no CirilandCore. O plugin gera `Lobby-Ultimate.zip` com as três pastas de mundo dentro do mesmo arquivo, mantendo `lobby`, `nether_lobby` e `end_lobby` independentes. Também gera um ZIP individual para cada mundo. O arquivo Ultimate facilita baixar um único pacote e extrair os três mundos no diretório de mundos do servidor.
+Execute `/theworld exportlobbies` no The World SMPCore. O plugin gera `Lobby-Ultimate.zip` com as três pastas de mundo dentro do mesmo arquivo, mantendo `lobby`, `nether_lobby` e `end_lobby` independentes. Também gera um ZIP individual para cada mundo. O arquivo Ultimate facilita baixar um único pacote e extrair os três mundos no diretório de mundos do servidor.
