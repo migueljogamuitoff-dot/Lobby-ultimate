@@ -27,3 +27,8 @@ Pacote unificado com os três mundos de lobby independentes. É um único reposi
 - CirilandCore
 
 Projeto Ciriland — mundos de lobby separados do Survival.
+
+
+## Pacote único para hospedagem
+
+Execute `/theworld exportlobbies` no CirilandCore. O plugin gera `Lobby-Ultimate.zip` com as três pastas de mundo dentro do mesmo arquivo, mantendo `lobby`, `nether_lobby` e `end_lobby` independentes. Também gera um ZIP individual para cada mundo. O arquivo Ultimate facilita baixar um único pacote e extrair os três mundos no diretório de mundos do servidor.
