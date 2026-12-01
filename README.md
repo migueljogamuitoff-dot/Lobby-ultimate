@@ -32,3 +32,7 @@ Projeto The World SMP — mundos de lobby separados do Survival.
 ## Pacote único para hospedagem
 
 Execute `/theworld exportlobbies` no The World SMPCore. O plugin gera `Lobby-Ultimate.zip` com as três pastas de mundo dentro do mesmo arquivo, mantendo `lobby`, `nether_lobby` e `end_lobby` independentes. Também gera um ZIP individual para cada mundo. O arquivo Ultimate facilita baixar um único pacote e extrair os três mundos no diretório de mundos do servidor.
+
+## Identificação dos NPCs
+
+O NPC de teleporte tem uma placa flutuante com o nome **The World SMP** e uma descrição da função (RTP). A placa usa TextDisplay com alcance de visualização ampliado, para continuar visível de mais longe. Clique com o botão direito no cartógrafo para abrir os destinos.
